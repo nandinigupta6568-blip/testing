@@ -1,1 +1,1 @@
-const secretKey = "16e58rf6t547746658rf6t547746658rf6t5477";
+const secretKey = "sk_test_51P9xYz2eZvKYlo2C9aBcDeFgHiJkLmNoPqRsTuVwXyZ";
